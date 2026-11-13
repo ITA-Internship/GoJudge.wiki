@@ -13,3 +13,5 @@
 - clear understanding of other pairs' tasks
 - worries (a little bit) about deadlines
 - workload balance (uneven task distribution)
+
+### Total velocity - 31 s.p.
