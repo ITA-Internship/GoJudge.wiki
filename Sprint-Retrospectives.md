@@ -15,3 +15,22 @@
 - workload balance (uneven task distribution)
 
 ### Total velocity - 31 s.p.
+
+
+
+# Sprint 2
+## 14/11/2026 - 29/11/2026
+
+### What went well
+- fast communication
+- good relationships
+- accurate task splitting balance
+
+
+
+### What needs improvement
+- lack of task clarification
+
+
+
+### Total velocity - 38 s.p.
